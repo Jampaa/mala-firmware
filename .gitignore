@@ -1,0 +1,7 @@
+.DS_Store
+
+# Arduino build output
+build/
+*.bin
+*.elf
+*.map
